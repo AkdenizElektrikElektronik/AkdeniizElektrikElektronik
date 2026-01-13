@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hakkımızda</title>
+  <link rel="icon" href="img/AKDENİZ DÜKKAN.jpg" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif}
+    body{background:#fff;color:#222}
+    a{text-decoration:none;color:inherit}
+
+    /* HEADER */
+    header{position:fixed;top:0;left:0;width:100%;z-index:100;background:#000}
+    .nav{max-width:1300px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:18px 20px;color:#fff}
+    .logo{font-size:28px;font-weight:700}
+    .menu{display:flex;gap:30px}
+    .menu li{list-style:none;position:relative;cursor:pointer}
+    .menu li:hover{color:#1a02a0}
+
+    /* DROPDOWN */
+    .dropdown{position:absolute;top:40px;left:0;background:rgba(0,0,0,.95);padding:30px;display:none;min-width:260px}
+    .dropdown a{display:block;color:#fff;margin-bottom:12px;font-size:14px}
+    .dropdown a:hover{color:#1a02a0}
+
+
+    /* HERO */
+    .hero{margin-top:80px;height:85vh;background:url('hero.jpg') center/cover no-repeat;display:flex;align-items:center;justify-content:center}
+    .hero h1{color:#fff;font-size:46px;font-weight:300}
+    .hero h1 span{font-weight:700}
+    
+
+    /* SEKTORLER */
+    .section{padding:90px 20px;text-align:center}
+    .section h2{font-size:48px;font-weight:300}
+    .underline{width:60px;height:3px;background:#1a02a0;margin:20px auto}
+    .section p{max-width:700px;margin:auto;color:#555}
+
+    .cards{margin-top:60px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;max-width:1300px;margin-left:auto;margin-right:auto}
+    .card{position:relative;height:300px;overflow:hidden;border-radius:4px}
+    .card img{width:100%;height:100%;object-fit:cover;transition:.4s}
+    .card span{position:absolute;bottom:20px;left:0;right:0;color:#ffffff;font-size:22px;font-weight:600}
+    .card::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.35)}
+    .card:hover img{transform:scale(1.08)}
+
+    /* FOOTER */
+    footer{background:#0d0d0d;color:#fff;padding:60px 20px}
+    .footer-wrap{max-width:1300px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+    footer h4{margin-bottom:15px;color:#1a02a0}
+    footer a{display:block;color:#ccc;margin-bottom:8px;font-size:14px}
+
+    .footer-logo{font-size:42px;font-weight:700}
+    .footer-logo span{color:#d2a85a}
+
+    @media(max-width:768px){
+      .footer-wrap{grid-template-columns:1fr}
+      .hero h1{font-size:32px}
+      .video-slider {
+  width: 100%;
+  height: 90vh;
+  background: #000;
+}
+
+.swiper,
+.swiper-wrapper,
+.swiper-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  position: relative;
+}
+
+.swiper-slide video {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.slide-content {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.slide-content h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.slide-content p {
+  font-size: 18px;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+  .slide-content h2 {
+    font-size: 30px;
+  }
+}
+    }
+  </style>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo"><img src="img/Adsız tasarım (1).png" alt="" height="150px" width="200px"></div>
+    <ul class="menu">
+      </li>
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="sektorelfaliyet.html">Sektörel Faaliyetlerimiz</a></li>
+      <li><a href="medya.html">Medya Merkezi</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+<img src="img/hakkimiz.jpg" alt="" width="500" height="500">
+</section>
+
+
+<section class="section">
+  <h2>Hakkımızda</h2>
+  <div class="underline"></div>
+  <p>Akdeniz Elektrik Elektronik olarak, ağır vasıta araçların elektrik–elektronik sistemlerinde profesyonel çözümler sunuyoruz.<br>Uzman ekibimizle birlikte klima, Webasto–Eberspacher tamiri, gösterge tamiri, beyin tamiri ve tüm elektrik bakım işlemlerinde kaliteli hizmet vermekteyiz.<br>
+    <br> Müşteri memnuniyetini ön planda tutarak modern teknoloji ile donatılmış sistemlerimiz sayesinde hızlı, güvenilir ve garantili hizmet sağlıyoruz.
+  </p>
+
+  <div style="display:flex; align-items:center; gap:15px; justify-content:center; margin-bottom:25px;">
+            <a href="https://www.instagram.com/akdeniz.elektrikelektronik?igsh=MTJ3cHo2enJjMzNn&utm_source=qr"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" 
+                 alt="Instagram" 
+                 style="width:40px; height:40px;">
+            <span style="font-size:22px; color:#000;">İNSTAGRAM</span>
+        </div></a>
+         <div style="display:flex; align-items:center; gap:15px; justify-content:center; margin-bottom:25px;">
+            <a href="https://www.facebook.com/share/17uJNvEhX5/?mibextid=wwXIfr"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" 
+                 alt="Facebook" 
+                 style="width:40px; height:40px;">
+            <span style="font-size:22px; color:#000;">FACEBOOK</span>
+        </div></a>
+        <div style="display:flex; align-items:center; gap:15px; justify-content:center;">
+            <a href="https://www.tiktok.com/@akdenizelkelektronik33?_r=1&_t=ZS-91yYhvABTRl"><img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" 
+                 alt="TikTok" 
+                 style="width:40px; height:40px;">
+            <span style="font-size:22px; color:#000;">TİKTOK</span>
+        </div></a>
+    </div>
+</section>
+<section class="section">
+  <h2>HİZMET VERDİĞİMİZ MARKALARIMIZ</h2>
+  <div class="underline"></div>
+  <p>Yerelden Globale Uzanan Profesyonel Çözümler.<br>AKDENİZ ELEKTRİK ELEKTRONİK
+  </p>
+  <div class="cards">
+    <div class="card"><img src="HİZMET VERİĞİMİZ MARKALAR/SCANİA.png"><span></span></div>
+    <div class="card"><img src="HİZMET VERİĞİMİZ MARKALAR/MERCEDES.png"><span></span></div>
+    <div class="card"><img src="HİZMET VERİĞİMİZ MARKALAR/man.png"><span></span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-wrap">
+    <div>
+        <h4>BİZ</h4>
+      <a>Hakkımızda</a>
+      <a>Sektörel Faaliyetlerimiz</a>
+      <a>Media Merkezi</a>
+      <a>İletişim</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

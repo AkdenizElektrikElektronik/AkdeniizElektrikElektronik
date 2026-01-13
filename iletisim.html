@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İletişim</title>
+  <link rel="icon" href="img/AKDENİZ DÜKKAN.jpg" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif}
+    body{background:#fff;color:#222}
+    a{text-decoration:none;color:inherit}
+
+    /* HEADER */
+    header{position:fixed;top:0;left:0;width:100%;z-index:100;background:#000}
+    .nav{max-width:1300px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:18px 20px;color:#fff}
+    .logo{font-size:28px;font-weight:700}
+    .menu{display:flex;gap:30px}
+    .menu li{list-style:none;position:relative;cursor:pointer}
+    .menu li:hover{color:#1a02a0}
+
+    /* DROPDOWN */
+    .dropdown{position:absolute;top:40px;left:0;background:rgba(0,0,0,.95);padding:30px;display:none;min-width:260px}
+    .dropdown a{display:block;color:#fff;margin-bottom:12px;font-size:14px}
+    .dropdown a:hover{color:#1a02a0}
+
+
+    /* HERO */
+    .hero{margin-top:80px;height:85vh;background:url('hero.jpg') center/cover no-repeat;display:flex;align-items:center;justify-content:center}
+    .hero h1{color:#fff;font-size:46px;font-weight:300}
+    .hero h1 span{font-weight:700}
+    
+
+    /* SEKTORLER */
+    .section{padding:90px 20px;text-align:center}
+    .section h2{font-size:48px;font-weight:300}
+    .underline{width:60px;height:3px;background:#1a02a0;margin:20px auto}
+    .section p{max-width:700px;margin:auto;color:#555}
+
+    .cards{margin-top:60px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;max-width:1300px;margin-left:auto;margin-right:auto}
+    .card{position:relative;height:300px;overflow:hidden;border-radius:4px}
+    .card img{width:100%;height:100%;object-fit:cover;transition:.4s}
+    .card span{position:absolute;bottom:20px;left:0;right:0;color:#ffffff;font-size:22px;font-weight:600}
+    .card::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.35)}
+    .card:hover img{transform:scale(1.08)}
+
+    /* FOOTER */
+    footer{background:#0d0d0d;color:#fff;padding:60px 20px}
+    .footer-wrap{max-width:1300px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+    footer h4{margin-bottom:15px;color:#1a02a0}
+    footer a{display:block;color:#ccc;margin-bottom:8px;font-size:14px}
+
+    .footer-logo{font-size:42px;font-weight:700}
+    .footer-logo span{color:#d2a85a}
+
+    @media(max-width:768px){
+      .footer-wrap{grid-template-columns:1fr}
+      .hero h1{font-size:32px}
+      .video-slider {
+  width: 100%;
+  height: 90vh;
+  background: #000;
+}
+
+.swiper,
+.swiper-wrapper,
+.swiper-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  position: relative;
+}
+
+.swiper-slide video {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.slide-content {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.slide-content h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.slide-content p {
+  font-size: 18px;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+  .slide-content h2 {
+    font-size: 30px;
+  }
+}
+    }
+
+
+
+
+    .contact-section {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    align-items: stretch;
+}
+
+/* Sol Görsel */
+.left-image {
+    flex: 1;
+}
+
+.left-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Orta Alan */
+.center-content {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.center-content h2 {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.info-box {
+    border: 4px solid #1a02a0;
+    border-top: none;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.info-box p {
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.info-box i {
+    color: #1a02a0;
+    margin-right: 10px;
+}
+
+/* Butonlar */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    flex: 1;
+    background: #1a02a0;
+    color: #fff;
+    text-align: center;
+    padding: 14px 10px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: gray;
+}
+
+/* Sağ Harita */
+.right-map {
+    flex: 1;
+}
+
+.right-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+  </style>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo"><img src="img/Adsız tasarım (1).png" alt="" height="150px" width="200px"></div>
+    <ul class="menu">
+        <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="hakkimiz.html">Hakkımızda</a></li>
+      <li><a href="sektorelfaliyet.html">Sektörel Faaliyetlerimiz</a></li>
+      <li><a href="medya.html">Medya Merkezi</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+<img src="iletişim/iletişim.jpg" alt="" width="1900" height="600">
+</section>
+
+
+<section class="contact-section">
+    <!-- Sol Görsel -->
+    <div class="left-image">
+        <img src="iletişim/konum.jpg" alt="Dağ Holding Bina">
+    </div>
+
+    <!-- Orta Bilgiler -->
+    <div class="center-content">
+        <h2>AKDENİZ ELEKTRİK ELEKTRONİK</h2>
+
+        <div class="info-box">
+            <p><i class="fa-solid fa-phone"></i>0 530 833 46 84 - MUSTAFA BALABAN</p>
+            <p><i class="fa-solid fa-phone"></i>0 545 553 32 20 - MEHMET CAN KALE</p>
+            <p><i class="fa-solid fa-phone"></i>0 545 762 30 03 - ABDULLAH CANDAN</p>
+            <p><i class="fa-solid fa-envelope"></i>akdeniizelektrikelektronik@gmail.com</p>
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+            Kemalpaşa Sanayi Sitesi, 2537. Sk. 20C,33470 AKDENİZ ELEKTRİK ELEKTRONİK <br> Tarsus / Mersin
+            </p>
+        </div>
+
+        <div class="buttons">
+            <a href="https://yandex.com.tr/maps/-/CLdgiG1h" class="btn">YANDEX YOL TARİFİ</a>
+            <a href="https://maps.apple/p/yGt3NTp8dMgIYS" class="btn">APPLE YOL TARİFİ</a>
+        </div>
+    </div>
+
+    <!-- Sağ Harita -->
+    <div class="right-map">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3189.125679570701!2d34.9174859765932!3d36.935163872209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1527df1c7d87349d%3A0x288ea07a2c35c8ca!2sKemalpa%C5%9Fa%20Sanayi%20Sitesi!5e0!3m2!1str!2sus!4v1768305843778!5m2!1str!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+
+<footer>
+  <div class="footer-wrap">
+    <div>
+        <h4>BİZ</h4>
+      <a>Hakkımızda</a>
+      <a>Sektörel Faaliyetlerimiz</a>
+      <a>Media Merkezi</a>
+      <a>İletişim</a>
+    </div>
+    
+  </div>
+</footer>
+
+</body>
+</html>
